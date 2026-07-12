@@ -16,7 +16,14 @@ export default function AppHero() {
     transactions: 0,
     networks: 0,
   });
-
+  
+  //Whatsapp link
+  const handleWhatsAppRedirect = () => {
+  const phoneNumber = "7797973486";
+  const message = "Hello! matlink, I am interested in your services. Please provide more information.";
+  const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+  window.open(url, '_blank');
+};
   useEffect(() => {
     const interval = setInterval(() => {
       setStats((prev) => {
@@ -230,7 +237,7 @@ export default function AppHero() {
               variants={itemVariants}
               className="mb-4 inline-flex items-center rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-sm text-amber-300"
             >
-              <span className="mr-2 rounded-full bg-amber-400 px-2 py-0.5 text-xs font-semibold text-white">
+              <span className="mr-2 rounded-full bg-amber-400 px-2 py-0.5 text-xs font-semibold text-black">
                 New
               </span>
               Introducing MatLink
@@ -307,20 +314,21 @@ export default function AppHero() {
               className="mb-8 flex flex-col flex-wrap gap-4 sm:flex-row lg:justify-end"
             >
               <Button
-                className="group rounded-full border-t border-amber-400 bg-gradient-to-b from-amber-500 to-orange-900 px-6 py-6 text-white shadow-lg shadow-amber-600/20 transition-all hover:shadow-amber-600/40"
+                className="group cursor-pointer rounded-full border-t border-amber-400 bg-gradient-to-b from-amber-500 to-orange-900 px-6 py-6 text-white shadow-lg shadow-amber-600/20 transition-all hover:shadow-amber-600/40"
                 size="lg"
+                onClick={handleWhatsAppRedirect}
               >
                 Connect Us
                 <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
               </Button>
 
-              <Button
+              {/* <Button
                 variant="outline"
                 className="rounded-full pt-6 pb-6 pl-4 pr-4 cursor-pointer border-amber-400/30 bg-transparent text-white hover:bg-amber-400/10 hover:text-white"
                 size="lg"
               >
                 View Demo
-              </Button>
+              </Button> */}
             </motion.div>
 
             <motion.div
@@ -328,7 +336,7 @@ export default function AppHero() {
               className="mx-auto flex items-center gap-3 rounded-full border border-slate-800 bg-slate-900/50 px-3 py-1 backdrop-blur-sm lg:mx-0 lg:ml-auto"
             >
               <span className="text-xs text-slate-300">
-                <span className="font-semibold text-white">20+</span>{' '}
+                <span className="font-semibold text-white">10+</span>{' '}
                 students already conected
               </span>
               <ArrowUpRight className="h-3 w-3 text-amber-400" />
