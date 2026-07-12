@@ -310,7 +310,7 @@ export default function AppHero() {
                 className="group rounded-full border-t border-amber-400 bg-gradient-to-b from-amber-500 to-orange-900 px-6 py-6 text-white shadow-lg shadow-amber-600/20 transition-all hover:shadow-amber-600/40"
                 size="lg"
               >
-                Start Building
+                Connect Us
                 <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
               </Button>
 
